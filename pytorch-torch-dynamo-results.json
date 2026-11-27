@@ -1,0 +1,205 @@
+{
+  "schema_version": 1,
+  "handoff": "0.5.0",
+  "date": "2026-11-26",
+  "artifacts": [
+    {
+      "name": "assembly",
+      "file": "assembly/dist/rustshift_dynamo_asm-0.1.0-cp312-abi3-manylinux_2_34_x86_64.whl",
+      "sha256": "658d1cf27675390f7467360095a8741816da293165bd0885d41ea55918d22d30",
+      "extensions": {
+        "rustshift_dynamo_asm/_native.abi3.so": "f3b0a77081ca99bbedf3905354fd27df6c4cf7eb0bb1052c0777c68e83257495"
+      }
+    },
+    {
+      "name": "bytecode",
+      "file": "bytecode/dist/rustshift_dynamo_bytecode-0.1.0-cp312-cp312-manylinux_2_34_x86_64.whl",
+      "sha256": "164e1ef521e1e27d29619a613f7cb7005c3ca0809f57461987c41b5a27301ebb",
+      "extensions": {
+        "rustshift_dynamo_bytecode/_native.cpython-312-x86_64-linux-gnu.so": "96f2fe05b534805cc3fcf2854236a0a901338839f70b8e2395bec56eefcefd47"
+      }
+    },
+    {
+      "name": "tracer",
+      "file": "tracer/wheels/rustshift_trace-0.1.0-cp312-abi3-manylinux_2_34_x86_64.whl",
+      "sha256": "97f692dddc17f6a8fb65e723116cdd7ffe02c094639fa767f8a66c2641e18c27",
+      "extensions": {
+        "rustshift_trace/_symbolic.abi3.so": "3625805d93583a21533a52f8b199b12fb92d161e4d281303f1f8b763af1337a2"
+      }
+    }
+  ],
+  "upstream": {
+    "outcomes": 279,
+    "passing_tests_reaching_rust": 264,
+    "passing_tests": 270,
+    "native_calls": 7753
+  },
+  "receipts": {
+    "assembly_corpus_215": {
+      "file": "assembly/evidence/torch-2.15.json",
+      "sha256": "61d843e4824a315091da656bafd402a4ed78f7df84c946478a49b969d737574e"
+    },
+    "assembly_corpus_291": {
+      "file": "assembly/evidence/torch-2.9.json",
+      "sha256": "39973bc88586437af8f5c494e4d76e491fb5d37a6e0628c48f556c932236bdee"
+    },
+    "caller_transfer": {
+      "file": "workflow/evidence/callers.json",
+      "sha256": "fdee26b5c460244c12bb70925c80413514dd388010aafefb7cc316bc13c0f90a"
+    },
+    "elements_final-depth20_original-tensor-deltas": {
+      "file": "nanochat/evidence/final-depth20/original-tensor-deltas.json",
+      "sha256": "2fb956c3951fbb5a1d8dfe598751cb943f5b4cab0f17d5cf577cfc114f2505f3"
+    },
+    "elements_release-inductor_original-tensor-deltas": {
+      "file": "nanochat/evidence/release-inductor/original-tensor-deltas.json",
+      "sha256": "5ac6cfc366052d47c887e3736c138c92e235a2537387fd5143e369cc6e834340"
+    },
+    "frontend_build": {
+      "file": "tracer/evidence/build.json",
+      "sha256": "fbbf9dc143839cd4c64d06475fe94e6218a7310294748a8779d7b2f30f18ee3c"
+    },
+    "frontend_model-aot-direct": {
+      "file": "tracer/evidence/model-aot-direct.json",
+      "sha256": "bbe93adc40386c229499391d104b2aa792181081d2149d8b75fcbdf49b3397fc"
+    },
+    "frontend_model-eager": {
+      "file": "tracer/evidence/model-eager.json",
+      "sha256": "accfcb1f2525714eebb19082cc872a6800a6989f6803e316bb84a5786a480e90"
+    },
+    "frontend_model-inductor-direct": {
+      "file": "tracer/evidence/model-inductor-direct.json",
+      "sha256": "36ea80b08521508c369498319436f96b5fe07158bb8562a798693857c3c99430"
+    },
+    "independent_SUMMARY": {
+      "file": "qualification/evidence/SUMMARY.json",
+      "sha256": "955801081dcd4637ae480fa7e3bedaa4b0a6e362748117e436c2bd70595016da"
+    },
+    "independent_first-optimizer-step": {
+      "file": "qualification/evidence/first-optimizer-step.json",
+      "sha256": "99394d392432ae7956bf9dceeb7c8c39a3cd100d3483148bbf4f14e8dd608c16"
+    },
+    "independent_sensitivity": {
+      "file": "qualification/evidence/sensitivity.json",
+      "sha256": "96375da833c7f7b3e875f64fec334ce81a2547ca490c00a1a8fa2ba8692167a1"
+    },
+    "phase_attribution": {
+      "file": "environment/attribution-inductor.json",
+      "sha256": "c930db6573fce833786483b8a3e278e50f52d4307ee60398dc74cf82769511a5"
+    },
+    "qualification_torch-215-aot-direct": {
+      "file": "qualification/evidence/final/torch-215-aot-direct.json",
+      "sha256": "2d357bb5e9ae429f8893705548fe98a7d9d82648b44168013f8ff83404b61789"
+    },
+    "qualification_torch-215-assembly": {
+      "file": "qualification/evidence/final/torch-215-assembly.json",
+      "sha256": "d08bde310576999ba102c7502cb91e32e670c32cb44080b375f98660f0e2e49c"
+    },
+    "qualification_torch-215-bytecode": {
+      "file": "qualification/evidence/final/torch-215-bytecode.json",
+      "sha256": "bc38707b6ed805d139a7f1ff5b430c4a6071ad07babdf74200ac42f8543c1607"
+    },
+    "qualification_torch-215-combined": {
+      "file": "qualification/evidence/final/torch-215-combined.json",
+      "sha256": "351dd07f8d761089dd6bda32b336277d632cb3a7416840aa996363686db6ddf7"
+    },
+    "qualification_torch-215-combined-inductor": {
+      "file": "qualification/evidence/final/torch-215-combined-inductor.json",
+      "sha256": "37c59c9b389e038d27bc7c5f19e1ef8d7bf4bd178c7083425b29499dfbccb709"
+    },
+    "qualification_torch-215-inductor-direct": {
+      "file": "qualification/evidence/final/torch-215-inductor-direct.json",
+      "sha256": "0b2dde801edb1861b28d017716c905765857fee8392f7535e9a2be56e2621136"
+    },
+    "qualification_torch-215-stock": {
+      "file": "qualification/evidence/final/torch-215-stock.json",
+      "sha256": "a065dcdc0b9b2625707eff68cdcc3744d1a9514e05a6228f95d14d6b64797910"
+    },
+    "qualification_torch-215-stock-hook-guards": {
+      "file": "qualification/evidence/final/torch-215-stock-hook-guards.json",
+      "sha256": "b385bbaeefee87bcb02e507d7e3a80c6a81152fb604c5ba504347e9e052b342c"
+    },
+    "qualification_torch-215-tracer": {
+      "file": "qualification/evidence/final/torch-215-tracer.json",
+      "sha256": "2928efb58858555c0822c399a2eeb6ad904376a209b6be2fe012462dd08c3dfe"
+    },
+    "qualification_torch-291-aot-direct": {
+      "file": "qualification/evidence/final/torch-291-aot-direct.json",
+      "sha256": "5cc160f8a8383f0c22ae350eff008a717063230ac5040bbe6620e62b460260ea"
+    },
+    "qualification_torch-291-assembly": {
+      "file": "qualification/evidence/final/torch-291-assembly.json",
+      "sha256": "bc5ea30f05a06ae2e911bf1d93af2df94fbd1afeaf0822c03f1f89eb0c682d50"
+    },
+    "qualification_torch-291-bytecode": {
+      "file": "qualification/evidence/final/torch-291-bytecode.json",
+      "sha256": "a03014db751b48fb921904c54ffe548ac40a7a115a3462674303ed5c26c23798"
+    },
+    "qualification_torch-291-combined": {
+      "file": "qualification/evidence/final/torch-291-combined.json",
+      "sha256": "870a88e102422a9c5ba3d9e95de4a323c65ae8351a7f0c8f82dabf13050427fa"
+    },
+    "qualification_torch-291-stock": {
+      "file": "qualification/evidence/final/torch-291-stock.json",
+      "sha256": "8b53bec2ddb4eb6512f272cc60585e64651d19e45b3e2ef8ae141ea7353b780e"
+    },
+    "qualification_torch-291-stock-hook-guards": {
+      "file": "qualification/evidence/final/torch-291-stock-hook-guards.json",
+      "sha256": "988123f2ec8d326b84735faf2c6ea6974878619ac2d9fa5fcf69654401681d4c"
+    },
+    "qualification_torch-291-tracer": {
+      "file": "qualification/evidence/final/torch-291-tracer.json",
+      "sha256": "4ff27f517436f56b700a72eab62937c53ef714f73a0620e98d25815a3b2ac674"
+    },
+    "training_after-edit": {
+      "file": "nanochat/evidence/after-edit/summary.json",
+      "sha256": "c1c905aea57f41088b547d3064f82389d8dbe145aecc64d97920805f7300ad66"
+    },
+    "training_final-depth20": {
+      "file": "nanochat/evidence/final-depth20/summary.json",
+      "sha256": "21c0db8f2c387264e04084e9e7a195c143a4f7b1824cf881d7bcecd210db0371"
+    },
+    "training_final-direct": {
+      "file": "nanochat/evidence/final-direct/summary.json",
+      "sha256": "44f0133d0e392506bf39152f59acee7c1971fa77842678d6fa6e85e176960e55"
+    },
+    "training_final-root": {
+      "file": "nanochat/evidence/final-root/summary.json",
+      "sha256": "476507150c9bf3f73e93c27725c6f1cfdc20442f49da83bc73e195c4b86c007e"
+    },
+    "training_platform": {
+      "file": "nanochat/evidence/platform.json",
+      "sha256": "f28f635216e0067aee28046c787205d07ca0e40e90b232f0d835ceb80229f8bb"
+    },
+    "training_release-frontend": {
+      "file": "nanochat/evidence/release-frontend/summary.json",
+      "sha256": "5d2e8725108715e36dceebb6bec7361314306eb656947e34b8ee85adcfe6eb5a"
+    },
+    "training_release-inductor": {
+      "file": "nanochat/evidence/release-inductor/summary.json",
+      "sha256": "1c9aebe25a845d3738d2a37c4647ab8ad39f40fc3692a521cb0afdc41322faae"
+    },
+    "training_verification": {
+      "file": "nanochat/evidence/verification.json",
+      "sha256": "b52b528b35872bc4831709365b21c42f9bf45d9bd50bf22f2b27333d2f321910"
+    },
+    "upstream_215": {
+      "file": "environment/upstream-combined-215.json",
+      "sha256": "217315f7e2d66e4b660cd5059fcec50bcaae6910a3d336cfe0c6fc369ccade1e"
+    },
+    "upstream_291": {
+      "file": "environment/upstream-combined-291.json",
+      "sha256": "2f659ea73185e93e985f994b768d7492e3541389741405a39e52d95a78d7ca25"
+    }
+  },
+  "training_on_distributed_wheels": [
+    "after-edit",
+    "final-depth20",
+    "final-direct",
+    "final-root",
+    "release-frontend",
+    "release-inductor"
+  ],
+  "device": "CPU; no GPU benchmark performed",
+  "scope": "ten functions used by stock TorchDynamo and a separate experimental, bounded FX frontend"
+}
